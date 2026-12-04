@@ -1,0 +1,14 @@
+{
+  "version": "0.2.1",
+  "releaseName": "AetherSwap v0.2.1",
+  "releaseNotes": "1. 后台巡检与成交历史连续失败时推送 Server酱通知\n2. 更新改走公开发布仓库（Gitee/GitHub），不再需要 Token",
+  "publishedAt": "2026-12-04T11:33:48.000Z",
+  "assetName": "AetherSwap-Setup-0.2.1.exe",
+  "assetSize": 103167804,
+  "sha256": "0d53dfdce0449db4cc5ee49159ccffbb7a46a8f98c1f1d02c235f90f23a4a63d",
+  "downloadUrl": "https://github.com/zhyao111/zhyao/releases/download/v0.2.1/AetherSwap-Setup-0.2.1.exe",
+  "parts": [
+    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.1/AetherSwap-Setup-0.2.1.exe.part1",
+    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.1/AetherSwap-Setup-0.2.1.exe.part2"
+  ]
+}
