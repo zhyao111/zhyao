@@ -1,14 +1,14 @@
 {
-  "version": "0.2.2",
-  "releaseName": "AetherSwap v0.2.2",
-  "releaseNotes": "1. 支持 C5、悠悠有品自动买入，保留多平台价格，目标平台下拉多选\r\n2. 新增 Steam 令牌导入/绑定向导\r\n3. 添加账号只需用户名和密码，自动获取 SteamID",
-  "publishedAt": "2026-12-04T17:49:50.374Z",
-  "assetName": "AetherSwap-Setup-0.2.2.exe",
-  "assetSize": 103210736,
-  "sha256": "a362a01bc34ebdef156414c4d4e57aedd01f31248c29c996c09506fb93ce63ce",
-  "downloadUrl": "https://github.com/zhyao111/zhyao/releases/download/v0.2.2/AetherSwap-Setup-0.2.2.exe",
+  "version": "0.2.3",
+  "releaseName": "AetherSwap v0.2.3",
+  "releaseNotes": "1. 更新渠道内置，设置页无需填写更新地址或访问令牌\r\n2. 启动时及运行期间自动检查更新，发现新版后弹窗提醒\r\n3. 更新弹窗支持直接下载、显示进度和安装重启",
+  "publishedAt": "2026-12-05T13:37:45.240Z",
+  "assetName": "AetherSwap-Setup-0.2.3.exe",
+  "assetSize": 103212997,
+  "sha256": "a7e360fcb05f6b36f53668d8de571085cc91490d5e68296caac01cefefab1a6f",
+  "downloadUrl": "https://github.com/zhyao111/zhyao/releases/download/v0.2.3/AetherSwap-Setup-0.2.3.exe",
   "parts": [
-    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.2/AetherSwap-Setup-0.2.2.exe.part1",
-    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.2/AetherSwap-Setup-0.2.2.exe.part2"
+    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.3/AetherSwap-Setup-0.2.3.exe.part1",
+    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.3/AetherSwap-Setup-0.2.3.exe.part2"
   ]
 }
