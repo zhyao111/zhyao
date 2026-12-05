@@ -1,14 +1,15 @@
 {
-  "version": "0.2.3",
-  "releaseName": "AetherSwap v0.2.3",
-  "releaseNotes": "1. 更新渠道内置，设置页无需填写更新地址或访问令牌\r\n2. 启动时及运行期间自动检查更新，发现新版后弹窗提醒\r\n3. 更新弹窗支持直接下载、显示进度和安装重启",
-  "publishedAt": "2026-12-05T13:37:45.240Z",
-  "assetName": "AetherSwap-Setup-0.2.3.exe",
-  "assetSize": 103212997,
-  "sha256": "a7e360fcb05f6b36f53668d8de571085cc91490d5e68296caac01cefefab1a6f",
-  "downloadUrl": "https://github.com/zhyao111/zhyao/releases/download/v0.2.3/AetherSwap-Setup-0.2.3.exe",
+  "version": "0.2.4",
+  "releaseName": "AetherSwap v0.2.4",
+  "releaseNotes": "1. 桌面端支持增量更新，复用本地安装包缓存并下载变化的数据块\r\n2. 缓存缺失、增量下载或校验失败时，自动切换到全量下载\r\n3. 保留国内分片下载、完整安装包和内置更新弹窗",
+  "publishedAt": "2026-12-05T16:36:50.600Z",
+  "assetName": "AetherSwap-Setup-0.2.4.exe",
+  "assetSize": 103538330,
+  "sha256": "6930208df043bda8a415b37d14e2cfca4e4c7e31c152da38060f7ef4b787a72e",
+  "sha512": "toMwogiFVYgBnJnQw4pwMpV/XlIAXBpjEZJQn9M0JxkKWByJtND/3sALDUGaf7wnCalrHlqekvLdZf+v31ZfEw==",
+  "downloadUrl": "https://github.com/zhyao111/zhyao/releases/download/v0.2.4/AetherSwap-Setup-0.2.4.exe",
   "parts": [
-    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.3/AetherSwap-Setup-0.2.3.exe.part1",
-    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.3/AetherSwap-Setup-0.2.3.exe.part2"
+    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.4/AetherSwap-Setup-0.2.4.exe.part1",
+    "https://gitee.com/zhyao333/zhyao/releases/download/v0.2.4/AetherSwap-Setup-0.2.4.exe.part2"
   ]
 }
